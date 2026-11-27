@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drmsmclinpath-rgb.github.io/msm/sitemap.xml
